@@ -4,7 +4,7 @@ anthropic>=0.40
 pydantic-settings>=2.0
 fastapi==0.128.0
 uvicorn>=0.30
-structlog>=23
+structlog>=26.1.0
 prometheus-fastapi-instrumentator>=7.0.0,<8.0.0
 opentelemetry-sdk>=1.27.0
 opentelemetry-instrumentation-fastapi>=0.48b0
